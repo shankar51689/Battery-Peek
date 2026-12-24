@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.ms.batterypeek"
+        applicationId = "com.ms.jhaanko"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
