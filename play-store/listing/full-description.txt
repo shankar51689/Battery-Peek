@@ -1,0 +1,28 @@
+Meet the tiny character who lives behind your battery icon.
+
+Battery Peek adds a cute animated pet to your status bar. It peeks out from the battery icon, waves, dances, swings and falls asleep, then hides again. When your battery runs low, it asks you for a charger.
+
+PICK YOUR PET
+Choose from eight characters: Billu the cat, Panda, Mendu the frog, Mirchi the chilli, Bhootu the ghost, Chai, Samosa and Robo.
+
+MAKE YOUR OWN
+Turn a photo into a character. The face is found and the background removed on your phone.
+
+CHOOSE WHAT IT DOES
+Pick one or more gestures, such as wave, dance, sleep, swing and hug. Your pet uses the ones you like.
+
+LOW BATTERY REMINDER
+At 15%, 10% and 5% your pet appears with a short message asking you to charge. You can turn this off at any time.
+
+FESTIVAL LOOKS
+Around Christmas and New Year your pet dresses up on its own. You can turn this off too.
+
+FITS YOUR PHONE
+Auto adjust finds your battery icon, or you can set the position and size by hand. You decide how often the pet appears.
+
+PERMISSIONS
+- Display over other apps: needed to show the pet on top of the status bar.
+- Notifications: shows that the app is running, with a button to turn it off.
+- Screen viewing: asked only when you tap Auto adjust. The app looks at the status bar to find the battery icon. Nothing is saved or sent.
+
+Battery Peek does not replace your battery icon. The pet appears around it, for a few seconds at a time.

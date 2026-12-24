@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="22.00" android:translateY="18.00" android:scaleX="0.1236" android:scaleY="0.1236">
+        <!-- Head, with the eyes and nose cut out -->
+        <path
+            android:fillType="evenOdd"
+            android:pathData="M118,66Q124,42 144,52L196,88Q255,72 314,88L366,52Q386,42 392,66L402,150Q420,236 372,292H138Q90,236 108,150zM182,212a23,32 0,1 0,46 0a23,32 0,1 0,-46 0M296,212a23,32 0,1 0,46 0a23,32 0,1 0,-46 0M244,246a16,11 0,1 0,32 0a16,11 0,1 0,-32 0"
+            android:fillColor="#000000" />
+        <!-- Battery, with a gap around the charge -->
+        <path
+            android:fillType="evenOdd"
+            android:pathData="M100,308H424Q472,308 472,356V442Q472,490 424,490H100Q52,490 52,442V356Q52,308 100,308zM106,336Q80,336 80,362V436Q80,462 106,462H418Q444,462 444,436V362Q444,336 418,336z"
+            android:fillColor="#000000" />
+        <path
+            android:pathData="M112,350H334Q350,350 350,366V432Q350,448 334,448H112Q94,448 94,432V366Q94,350 112,350zM482,366H486Q502,366 502,382V418Q502,434 486,434H482z"
+            android:fillColor="#000000" />
+    </group>
+</vector>

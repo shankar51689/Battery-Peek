@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery Peek</string>
+
+    <string name="permission_title">Permission needed</string>
+    <string name="permission_body">To show the character on the status bar, allow \"Display over other apps\" for Battery Peek.</string>
+    <string name="permission_button">Grant permission</string>
+
+    <string name="enable_title">Show character</string>
+    <string name="show_now">Show now</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+
+    <string name="section_character">Character</string>
+    <string name="section_style">Gesture</string>
+    <string name="section_when">When to appear</string>
+    <string name="section_position">Battery icon position</string>
+
+    <string name="style_gift">Gift</string>
+    <string name="style_party">Party</string>
+    <string name="style_wave">Wave</string>
+    <string name="style_dance">Dance</string>
+    <string name="style_sleep">Sleep</string>
+    <string name="style_swing">Swing</string>
+    <string name="style_hug">Hug</string>
+    <string name="style_run">Run</string>
+    <string name="style_sit">Sit</string>
+    <string name="style_top">Peek</string>
+    <string name="style_side">Peek side</string>
+    <string name="style_hang">Peek below</string>
+
+    <string name="repeat_every">Repeat every</string>
+    <string name="seconds">%1$d seconds</string>
+    <string name="on_charge">When charger is connected</string>
+    <string name="on_low">When battery is low</string>
+    <string name="on_low_body">Reminds you to charge at 15%, 10% and 5%</string>
+    <string name="on_unlock">When phone is unlocked</string>
+
+    <string name="charge_title">%1$d%% battery left</string>
+    <string name="charge_body">Please charge me!</string>
+
+    <string name="festival_looks">Festival looks</string>
+    <string name="festival_looks_body">Hats, colours and an extra gesture around Christmas and New Year</string>
+
+    <string name="auto_adjust_title">Auto adjust</string>
+    <string name="auto_adjust_body">Your phone will ask for permission to view the screen once. The app only looks at the status bar to find the battery icon. Nothing is saved or sent.</string>
+    <string name="auto_adjust_button">Auto adjust</string>
+    <string name="auto_adjust_running">Finding the battery icon…</string>
+    <string name="auto_adjust_done">All set! If it is slightly off, fine-tune it below.</string>
+    <string name="auto_adjust_failed">Battery icon not found. Hold your phone upright and try again, or set the position below.</string>
+
+    <string name="tuning_title">Show guide</string>
+    <string name="tuning_body">Move the red outline over your battery icon</string>
+    <string name="tuning_needs_service">Turn on \"Show character\" first</string>
+    <string name="slider_right">Distance from right</string>
+    <string name="slider_vertical">Up / down</string>
+    <string name="slider_width">Icon width</string>
+    <string name="slider_height">Icon height</string>
+    <string name="slider_size">Character size</string>
+    <string name="slider_speed">Speed</string>
+    <string name="value_dp">%1$s dp</string>
+    <string name="value_percent">%1$d%%</string>
+    <string name="adjust_manually">Adjust manually</string>
+    <string name="adjust_manually_body">Position, icon size and character size</string>
+    <string name="reset_position">Reset position</string>
+
+    <string name="cancel">Cancel</string>
+    <string name="photo_add">Add photo</string>
+    <string name="photo_choose">Choose photo</string>
+    <string name="photo_tip">Create a character from your own photo. Use a clear, front-facing photo with good light and the full head visible. Your photo stays on your phone.</string>
+    <string name="photo_working">Creating your character…</string>
+    <string name="photo_downloading">Downloading the background removal model. This happens only once. Please stay connected to the internet.</string>
+    <string name="photo_problem_title">This photo did not work</string>
+    <string name="photo_problem_unreadable">This photo could not be opened. Please choose another one.</string>
+    <string name="photo_problem_small_face">The face is too small. Choose a closer photo, or crop it manually.</string>
+    <string name="photo_problem_nothing">No clear subject found. Choose a photo with one subject and a plain background.</string>
+    <string name="photo_problem_no_cutout">The background could not be removed. Check your internet connection and try again, or crop it manually.</string>
+    <string name="photo_pick_another">Change photo</string>
+    <string name="photo_crop_myself">Crop manually</string>
+    <string name="photo_crop_title">Crop photo</string>
+    <string name="photo_crop_body">Drag to move and pinch to zoom until the subject fits inside the oval.</string>
+    <string name="photo_crop_done">Continue</string>
+    <string name="photo_kind_face">Face detected</string>
+    <string name="photo_kind_thing">Subject detected</string>
+    <string name="photo_kind_sticker">Sticker ready</string>
+    <string name="photo_kind_manual">Your character</string>
+    <string name="photo_blurry">This photo looks a little blurry. A sharper one will give a better result.</string>
+    <string name="photo_real_size">Actual size preview</string>
+    <string name="photo_eyes">Drag the eyes into place</string>
+    <string name="photo_eye_size">Eye size</string>
+    <string name="photo_use_whole">Use full subject</string>
+    <string name="photo_name">Name</string>
+    <string name="photo_default_name">My buddy</string>
+    <string name="photo_save">Save and use</string>
+    <string name="photo_save_failed">Could not save. Free up some storage and try again.</string>
+    <string name="photo_delete">Delete %1$s</string>
+    <string name="photo_delete_title">Delete %1$s?</string>
+    <string name="photo_delete_body">This character will be removed permanently. Your original photo will not be affected.</string>
+    <string name="photo_delete_confirm">Delete</string>
+
+    <string name="channel_name">Character service</string>
+    <string name="notification_title">Battery Peek is running</string>
+    <string name="notification_text">Your character is hiding behind the battery icon</string>
+    <string name="notification_stop">Turn off</string>
+</resources>
