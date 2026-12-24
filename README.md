@@ -1,6 +1,6 @@
 # Battery Peek
 
-![Battery Peek: a tiny pet lives on your battery icon](play-store/images/feature-graphic-1024x500.png)
+![Battery Peek: a tiny pet lives on your battery icon](docs/images/banner.png)
 
 Battery Peek is an Android app that puts a tiny animated pet on your status bar. It peeks out from the battery icon, waves, dances and swings, then hides again. When the battery runs low, it asks you for a charger.
 
@@ -8,7 +8,7 @@ Battery Peek is an Android app that puts a tiny animated pet on your status bar.
 
 | Your pet | Low battery | Pick a pet | Gestures |
 |---|---|---|---|
-| <img src="play-store/images/phone-1.png" width="200" alt="Billu the cat waving from the battery"> | <img src="play-store/images/phone-2.png" width="200" alt="Panda saying: 15% battery left, please charge me"> | <img src="play-store/images/phone-3.png" width="200" alt="Mirchi the chilli dancing on a swing"> | <img src="play-store/images/phone-4.png" width="200" alt="Mendu the frog hanging from the battery"> |
+| <img src="docs/images/screen-1.png" width="200" alt="Billu the cat waving from the battery"> | <img src="docs/images/screen-2.png" width="200" alt="Panda saying: 15% battery left, please charge me"> | <img src="docs/images/screen-3.png" width="200" alt="Mirchi the chilli dancing on a swing"> | <img src="docs/images/screen-4.png" width="200" alt="Mendu the frog hanging from the battery"> |
 
 ## What it does
 

@@ -8,7 +8,9 @@ local.properties
 *.jks
 *.keystore
 keystore.properties
-play-store/upload/
+
+# Play Store files are handled on the owner's computer
+play-store/
 
 # Local tools and design drafts
 .claude/
