@@ -21,26 +21,6 @@ Battery Peek is an Android app that puts a tiny animated pet on your status bar.
 
 The app does not replace the battery icon. The pet appears around it for a few seconds at a time.
 
-## Build it yourself
-
-You need JDK 17 or newer and the Android SDK, or a recent Android Studio. The app runs on Android 8.0 (API 26) and newer.
-
-```sh
-git clone https://github.com/shankar51689/Battery-Peek.git
-cd Battery-Peek
-./gradlew :app:assembleDebug
-```
-
-On Windows, use `.\gradlew.bat` in place of `./gradlew`. The app file is written to `app/build/outputs/apk/debug/`.
-
-Run the tests:
-
-```sh
-./gradlew :app:testDebugUnitTest
-```
-
-On Windows, `.\release.bat` makes a signed release file. It asks for your own signing details the first time. The key and passwords stay on your computer and are ignored by git.
-
 ## Permissions
 
 | Permission | Why |
